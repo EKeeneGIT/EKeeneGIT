@@ -19,7 +19,7 @@ I work at the intersection of go-to-market strategy, applied AI, business econom
 | Project | Focus |
 | --- | --- |
 | **Jarvis** | Personal AI operating system combining agent coordination, project management, voice interaction, and knowledge retrieval. |
-| **Development Investment Advisor** | Technology investment decision support, including scope, cost forecasting, delivery alternatives, implementation evidence, and portfolio prioritization. |
+| **[Development Investment Advisor](https://github.com/EKeeneGIT/development-investment-advisor-oss/blob/main/docs/case-study.md)** | Technology investment decision support, including scope, cost forecasting, delivery alternatives, implementation evidence, and portfolio prioritization. [Try the fictional demo](https://dia-investment-demo.ekeene2412.chatgpt.site) · [Source code](https://github.com/EKeeneGIT/development-investment-advisor-oss). |
 | **[Marketing Budget Planner](case-studies/marketing-budget-planner.md)** | Connects ARR assumptions, headcount, programmatic allocations, monthly timing, and reviewed expenses. [Try the fictional demo](https://marketing-budget-planner-demo.ekeene2412.chatgpt.site). |
 | **[Wine CellarIQ](case-studies/wine-cellariq.md)** | A personal app I built to track my wine inventory at home, including storage, bottle history, drinking guidance, and winery visits. [Try the fictional demo](https://cellariq-demo.ekeene2412.chatgpt.site). |
 
