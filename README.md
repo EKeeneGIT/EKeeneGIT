@@ -33,6 +33,7 @@ I use AI-assisted development tools to translate business problems into product 
 ## Professional background
 
 - MBA, The George Washington University
+- BA, University of North Carolina at Chapel Hill
 - AWS Certified AI Practitioner
 - AWS Certified Cloud Practitioner
 - Certified ScrumMaster
