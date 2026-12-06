@@ -16,17 +16,18 @@ I work at the intersection of go-to-market strategy, applied AI, business econom
 
 ## Selected independent projects
 
-[Explore all five interactive demos](https://ekeenegit.github.io/portfolio-demos/) · [Demo repository](https://github.com/EKeeneGIT/portfolio-demos)
+[Explore five fictional interactive demos](https://ekeenegit.github.io/portfolio-demos/) · [Demo repository](https://github.com/EKeeneGIT/portfolio-demos)
 
 | Project | Focus |
 | --- | --- |
+| **[Global AI Innovation Observatory](https://global-ai-observatory-elan.ekeene2412.chatgpt.site/)** | A working global evidence dashboard connecting AI research, companies, grants, infrastructure, and emerging capabilities. Explore source-linked activity and time-bounded breakthrough hypotheses, with daily snapshot refreshes and visible evidence limitations. [Explore the live Observatory](https://global-ai-observatory-elan.ekeene2412.chatgpt.site/). |
 | **[Jarvis Mission Control](case-studies/jarvis-mission-control.md)** | Personal project workspace combining portfolio views, advisor coordination, human-reviewed next actions, Momentum, and a voice-interface preview. [Try the fictional demo](https://ekeenegit.github.io/portfolio-demos/jarvis/). |
 | **[Development Investment Advisor](https://github.com/EKeeneGIT/development-investment-advisor-oss/blob/main/docs/case-study.md)** | Technology investment decision support, including scope, cost forecasting, delivery alternatives, implementation evidence, and portfolio prioritization. [Try the fictional demo](https://ekeenegit.github.io/portfolio-demos/dia/) · [Source code](https://github.com/EKeeneGIT/development-investment-advisor-oss). |
 | **[Marketing Budget Planner](case-studies/marketing-budget-planner.md)** | Connects ARR assumptions, headcount, programmatic allocations, monthly timing, and reviewed expenses. [Try the fictional demo](https://ekeenegit.github.io/portfolio-demos/marketing-budget-planner/). |
 | **[Wine CellarIQ](case-studies/wine-cellariq.md)** | A personal app I built to track my wine inventory at home, including storage, bottle history, drinking guidance, and winery visits. [Try the fictional demo](https://ekeenegit.github.io/portfolio-demos/wine-cellariq/). |
 | **[Keene Lineage Lab](case-studies/keene-lineage-lab.md)** | Genealogy research that separates source claims, tester and kit identities, evidence snapshots, and reviewed hypotheses. [Try the fictional demo](https://ekeenegit.github.io/portfolio-demos/keene-lineage-lab/). |
 
-Explore the [Marketing Budget Planner case study](case-studies/marketing-budget-planner.md) and [fictional demo](https://ekeenegit.github.io/portfolio-demos/marketing-budget-planner/), or the [Development Investment Advisor case study](https://github.com/EKeeneGIT/development-investment-advisor-oss/blob/main/docs/case-study.md) and [demo](https://ekeenegit.github.io/portfolio-demos/dia/). Also explore [Wine CellarIQ](case-studies/wine-cellariq.md), built for managing my wine inventory at home. The [Keene Lineage Lab case study](case-studies/keene-lineage-lab.md) shows how I organize uncertain family research while preserving evidence. Explore [Jarvis Mission Control](case-studies/jarvis-mission-control.md) for portfolio visibility and human-reviewed advisor workflows. The original Jarvis, Marketing Budget Planner, Wine CellarIQ, and Keene Lineage Lab applications, source code, and private datasets remain private. DIA has a separate open-source release.
+The five portfolio demos use fictional data. The Observatory is a separate working application built on permitted public evidence; its breakthrough hypotheses are exploratory, not validated predictions. Original applications and private datasets remain private. Development Investment Advisor also has a separate open-source release.
 
 ## How I approach development
 
