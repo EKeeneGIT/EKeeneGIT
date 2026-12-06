@@ -2,7 +2,7 @@
 
 **Connecting growth assumptions, marketing allocations, and reviewed spending in one planning workflow.**
 
-[Try the public fictional demo](https://marketing-budget-planner-demo.ekeene2412.chatgpt.site)
+[Try the public fictional demo](https://ekeenegit.github.io/portfolio-demos/marketing-budget-planner/)
 
 ## The business problem
 
