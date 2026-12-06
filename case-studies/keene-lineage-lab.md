@@ -2,7 +2,7 @@
 
 **A genealogy research workspace that keeps source material, uncertain connections, and reviewed conclusions separate.**
 
-[Explore the fictional demo](https://keene-lineage-lab-demo.ekeene2412.chatgpt.site)
+[Explore the fictional demo](https://ekeenegit.github.io/portfolio-demos/keene-lineage-lab/)
 
 ## The problem
 
