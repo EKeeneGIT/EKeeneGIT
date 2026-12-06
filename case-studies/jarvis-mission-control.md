@@ -2,7 +2,7 @@
 
 **A personal workspace for understanding my projects, coordinating AI advisors, and following through on next actions.**
 
-[Explore the fictional demo](https://jarvis-mission-control-demo.ekeene2412.chatgpt.site)
+[Explore the fictional demo](https://ekeenegit.github.io/portfolio-demos/jarvis/)
 
 ## Why I built it
 
