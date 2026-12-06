@@ -2,7 +2,7 @@
 
 **A personal tool I built to track my wine inventory at home.**
 
-[Explore the fictional demo](https://cellariq-demo.ekeene2412.chatgpt.site)
+[Explore the fictional demo](https://ekeenegit.github.io/portfolio-demos/wine-cellariq/)
 
 ## Why I built it
 
