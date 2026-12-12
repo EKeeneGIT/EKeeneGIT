@@ -16,19 +16,19 @@ I work at the intersection of go-to-market strategy, applied AI, business econom
 
 ## Selected independent projects
 
-[Explore five fictional interactive demos](https://ekeenegit.github.io/portfolio-demos/) · [Demo repository](https://github.com/EKeeneGIT/portfolio-demos)
+[Explore six fictional interactive demos](https://ekeenegit.github.io/portfolio-demos/) · [Demo repository](https://github.com/EKeeneGIT/portfolio-demos)
 
 | Project | Focus |
 | --- | --- |
 | **[Global AI Innovation Observatory](case-studies/global-ai-innovation-observatory.md)** | A working global evidence dashboard connecting AI research, companies, grants, infrastructure, and emerging capabilities. Explore source-linked activity and time-bounded breakthrough hypotheses, with daily snapshot refreshes and visible evidence limitations. [Explore the live Observatory](https://global-ai-observatory-elan.ekeene2412.chatgpt.site/). |
-| **[Opinion OS](case-studies/opinion-os.md)** | A private writing workspace that turns research, interviews and my own beliefs into published points of view. An approved argument gates drafting; reviewer and reader personas challenge each draft; a style check catches common AI tells; and I approve every piece. Private application, no public demo. |
+| **[Opinion OS](case-studies/opinion-os.md)** | A private writing workspace that turns research, interviews and my own beliefs into published points of view. An approved argument gates drafting; reviewer and reader personas challenge each draft; a style check catches common AI tells; and I approve every piece. [Try the fictional demo](https://ekeenegit.github.io/portfolio-demos/opinion-os/). |
 | **[Jarvis Mission Control](case-studies/jarvis-mission-control.md)** | Personal project workspace combining portfolio views, advisor coordination, human-reviewed next actions, Momentum, and a voice-interface preview. [Try the fictional demo](https://ekeenegit.github.io/portfolio-demos/jarvis/). |
 | **[Development Investment Advisor](https://github.com/EKeeneGIT/development-investment-advisor-oss/blob/main/docs/case-study.md)** | Technology investment decision support, including scope, cost forecasting, delivery alternatives, implementation evidence, and portfolio prioritization. [Try the fictional demo](https://ekeenegit.github.io/portfolio-demos/dia/) · [Source code](https://github.com/EKeeneGIT/development-investment-advisor-oss). |
 | **[Marketing Budget Planner](case-studies/marketing-budget-planner.md)** | Connects ARR assumptions, headcount, programmatic allocations, monthly timing, and reviewed expenses. [Try the fictional demo](https://ekeenegit.github.io/portfolio-demos/marketing-budget-planner/). |
 | **[Wine CellarIQ](case-studies/wine-cellariq.md)** | A personal app I built to track my wine inventory at home, including storage, bottle history, drinking guidance, and winery visits. [Try the fictional demo](https://ekeenegit.github.io/portfolio-demos/wine-cellariq/). |
 | **[Keene Lineage Lab](case-studies/keene-lineage-lab.md)** | Genealogy research that separates source claims, tester and kit identities, evidence snapshots, and reviewed hypotheses. [Try the fictional demo](https://ekeenegit.github.io/portfolio-demos/keene-lineage-lab/). |
 
-The five portfolio demos use fictional data. The Observatory is a separate working application built on permitted public evidence; its breakthrough hypotheses are exploratory, not validated predictions. Opinion OS is a private application with no public demo. Original applications and private datasets remain private. Development Investment Advisor also has a separate open-source release.
+The six portfolio demos use fictional data. The Observatory is a separate working application built on permitted public evidence; its breakthrough hypotheses are exploratory, not validated predictions. Original applications and private datasets remain private. Development Investment Advisor also has a separate open-source release.
 
 ## How I approach development
 

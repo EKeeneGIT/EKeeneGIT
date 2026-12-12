@@ -2,7 +2,7 @@
 
 **A private writing workspace that turns what I know into published points of view, with me approving every step.**
 
-Private application · no public demo
+[Explore the fictional demo](https://ekeenegit.github.io/portfolio-demos/opinion-os/)
 
 ## Why I built it
 
@@ -34,7 +34,9 @@ Nothing is lost. Every edit preserves the previous text in version history, rest
 
 ## Boundaries
 
-Opinion OS is private and has no public demo or source release. Its data is my own writing and research.
+The public demo is an independent, reduced demonstration with an invented founder, company, data and drafts. Writing, reviews, scores and reader objections are prepared examples; no live AI, accounts or external services are connected, and publishing is disabled. The style check runs the same deterministic rules as the private application. Changes stay in page memory and reset on reload.
+
+The original application, its source code and its data, which is my own writing and research, remain private.
 
 Scores and style checks are aids to my judgment, not measures of quality or guarantees that text will not read as AI-assisted. Drafts are AI-assisted; I review, edit and approve everything published under my name.
 
