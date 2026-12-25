@@ -2,7 +2,7 @@
 
 **An evidence-led application for seeing where AI activity is gathering—and what it might lead to next.**
 
-[Explore the live Observatory](https://global-ai-observatory-elan.ekeene2412.chatgpt.site/)
+[Explore the live Observatory](https://global-ai-innovation-observatory.vercel.app/)
 
 ## Why I built it
 
