@@ -31,6 +31,8 @@ I work at the intersection of go-to-market strategy, applied AI, business econom
 
 The six portfolio demos use fictional data. The Observatory is a separate working application built on permitted public evidence; its breakthrough hypotheses are exploratory, not validated predictions. Original applications and private datasets remain private. Development Investment Advisor also has a separate open-source release.
 
+**Just for fun:** [Music Pond](https://ekeenegit.github.io/music-pond/), a pond that plays itself. Tap the water, and the ripples ring the lily pads like bells. Built with Claude Code.
+
 ## How I approach development
 
 I use AI-assisted development tools to translate business problems into product requirements, prototypes, working applications, and validation workflows. My focus is on usability, measurable value, responsible automation, human oversight, and evidence-based decisions.
